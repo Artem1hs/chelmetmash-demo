@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ef412b">
+  <meta name="description" content="Концепция корпоративного сайта Челябметмаш: изготовление деталей по чертежам, металлообработка и подшипники скольжения.">
+  <title>Челябметмаш — детали для большой промышленности</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <div class="topline"><div class="wrap"><span>Производственное предприятие · Челябинск</span><a href="mailto:metalloobr_2005@mail.ru">metalloobr_2005@mail.ru</a></div></div>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/" aria-label="Челябметмаш — главная"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M2 36 13 6h8L10 36ZM15 36 26 6h7L22 36ZM27 36l7-20 7 20Z" fill="currentColor"/></svg><span>ЧЕЛЯБМЕТМАШ<small>МЕТАЛЛООБРАБОТКА И МАШИНОСТРОЕНИЕ</small></span></a>
+      <nav class="nav" aria-label="Главная навигация">
+        <a href="#/catalog">Продукция</a><a href="#/services">Услуги</a><a href="#/production">Производство</a><a href="#/about">О компании</a><a href="#/contacts">Контакты</a>
+      </nav>
+      <button class="button small header-cta" data-request>Отправить чертёж</button>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="footer">
+    <div class="wrap footer-main"><div><a class="brand" href="#/"><svg viewBox="0 0 42 42" aria-hidden="true"><path d="M2 36 13 6h8L10 36ZM15 36 26 6h7L22 36ZM27 36l7-20 7 20Z" fill="currentColor"/></svg><span>ЧЕЛЯБМЕТМАШ<small>МЕТАЛЛООБРАБОТКА И МАШИНОСТРОЕНИЕ</small></span></a><p>Детали и сборочные единицы<br>по вашим чертежам.</p></div><div class="footer-nav"><a href="#/catalog">Продукция</a><a href="#/services">Металлообработка</a><a href="#/production">Производство</a><a href="#/about">О компании</a><a href="#/gallery">Фотогалерея</a></div><div class="footer-contact"><a href="tel:+73517724216">+7 (351) 772-42-16</a><a href="mailto:metalloobr_2005@mail.ru">metalloobr_2005@mail.ru</a><p>Челябинск, ул. Героев Танкограда,<br>28П, строение 1</p></div></div>
+    <div class="wrap footer-bottom"><span>© 2026 Челябметмаш</span><span>Концепция сайта · фотографии иллюстративные</span><button class="text-button" data-prototype>О прототипе</button></div>
+  </footer>
+  <dialog id="request-dialog" class="request-dialog"><button class="close-dialog" aria-label="Закрыть окно">×</button><div id="request-content"></div></dialog>
+  <dialog id="photo-dialog" class="photo-dialog"><button class="close-dialog" aria-label="Закрыть фотографию">×</button><img alt=""><p></p></dialog>
+  <dialog id="info-dialog" class="info-dialog"><button class="close-dialog" aria-label="Закрыть окно">×</button><h2>Индивидуальная концепция<br>для «Челябметмаш»</h2><p>Восемь типов страниц, каталог с поиском и фильтрами, карточки продукции и форма расчёта с чертежами.</p><p>Тексты основаны на переписке и публичном описании предприятия. Фотографии показывают визуальный подход и не являются фотографиями производства «Челябметмаш». Точные параметры продукции уточняются по документации.</p><p>Данные формы никуда не отправляются. Демонстрационная панель управления сохраняет изменения только в этом браузере.</p><a class="button" href="#/admin" id="open-admin">Посмотреть панель управления</a></dialog>
+  <div id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
